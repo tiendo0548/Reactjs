@@ -1,0 +1,17 @@
+buổi 1
+SPA: ko SEO được
+component: thành phần
+
+
+
+
+
+
+(reactjs chỉ SPA dc, ko mutiple page dc nên ko SEO dc
+==> nestjs làm dc cả 2 spa và mutiple
+
+SEO: mua bán)
+
+
+npm run dev: chay 
+ctrl C tat port de cai tailwin
